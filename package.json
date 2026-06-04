@@ -1,0 +1,25 @@
+{
+  "name": "sui-clmm-package",
+  "private": true,
+  "license": "GPL-2.0-or-later",
+  "type": "module",
+  "scripts": {
+    "create-pool": "tsx scripts/create-pool.ts",
+    "mint-mock-token": "tsx scripts/mint-mock-token.ts",
+    "mint-position": "tsx scripts/mint-position.ts",
+    "increase-liquidity": "tsx scripts/increase-liquidity.ts",
+    "decrease-liquidity": "tsx scripts/decrease-liquidity.ts",
+    "poke-and-collect-position": "tsx scripts/poke-and-collect-position.ts",
+    "burn-and-close-position": "tsx scripts/burn-and-close-position.ts",
+    "swap": "tsx scripts/swap.ts"
+  },
+  "dependencies": {
+    "@mysten/sui": "^2.0.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
